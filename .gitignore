@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+server.log
+
+# OS files
+.DS_Store
+
+# Database files
+*.db
+*.sqlite3
+debt_collection.db
+
+# Temporary files
+uploads/
+temp/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# AWS SAM
+.aws-sam/
+samconfig.toml
+
+# Lambda deployment (legacy)
+lambda_handlers.py
+template-complete.yaml
+LAMBDA_DEPLOYMENT_GUIDE.md
+
+# IDE
+.vscode/
+.idea/
